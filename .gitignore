@@ -150,3 +150,10 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+# Terraform local state and generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
